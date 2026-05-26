@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   font-family: 'Poppins', sans-serif;
   background-color: #eef2f7;
@@ -56,6 +60,9 @@ button {
   border: none;
   transition: 0.3s;
   font-weight: bold;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-top: 10px;
 }
 
 button:hover {
