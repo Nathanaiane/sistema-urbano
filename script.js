@@ -11,7 +11,7 @@ function login() {
   document.getElementById("loginBox").style.display = "none";
   document.getElementById("sistema").style.display = "block";
 
-  // esconder/mostrar conforme tipo
+  
   if (usuario === "admin") {
     document.getElementById("formulario").style.display = "none";
     document.getElementById("filtroBox").style.display = "block";
