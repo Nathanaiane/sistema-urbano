@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema Urbano</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Sistema de Solicitações Urbanas</h1>
+
+  <!-- LOGIN -->
+  <div class="container card" id="loginBox">
+    <h2>Login</h2>
+    <select id="tipoUsuario">
+      <option value="cidadao">Cidadão</option>
+      <option value="admin">Prefeitura (Admin)</option>
+    </select>
+    <button onclick="login()">Entrar</button>
+  </div>
+
+  <!-- SISTEMA -->
+  <div id="sistema" style="display:none;" class="container">
+
+    <!-- FORMULÁRIO (SÓ CIDADÃO) -->
+    <div class="card" id="formulario">
+      <h2>Nova Solicitação</h2>
+
+      <select id="tipo">
+        <option value="Buraco">Buraco</option>
+        <option value="Iluminação">Iluminação</option>
+        <option value="Lixo">Lixo</option>
+        <option value="Água">Água</option>
+      </select>
+
+      <input type="text" id="rua" placeholder="Nome da rua">
+      <input type="text" id="bairro" placeholder="Digite o bairro">
+
+      <button onclick="adicionarSolicitacao()">Enviar</button>
+    </div>
+
+    <!-- FILTRO (SÓ ADMIN) -->
+    <div class="card" id="filtroBox" style="display:none;">
+      <input type="text" id="filtro" placeholder="Filtrar por bairro" onkeyup="filtrar()">
+    </div>
+
+    <!-- LISTA -->
+    <div class="card">
+      <h2>Solicitações</h2>
+      <div id="lista"></div>
+    </div>
+
+    <!-- RESUMO -->
+    <div class="card">
+      <h2>Resumo</h2>
+      <div id="resumo"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
